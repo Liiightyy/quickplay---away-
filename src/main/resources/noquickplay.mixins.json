@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.example.noquickplay.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MainMixin",
+    "QuickPlayLogMixin"
+  ]
+}

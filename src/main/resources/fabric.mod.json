@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "noquickplay",
+  "version": "${version}",
+  "name": "No Quickplay (Multiplayer)",
+  "description": "Strips quickplay multiplayer args to prevent crash on dimension/lobby switch",
+  "authors": [
+    "you"
+  ],
+  "environment": "client",
+  "entrypoints": {},
+  "mixins": [
+    "noquickplay.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.1 <=26.1.2"
+  }
+}
